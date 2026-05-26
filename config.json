@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "notifydetch",
+        "uuid": 2937210,
+        "checksum": "mcnyne"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
